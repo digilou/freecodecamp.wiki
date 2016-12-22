@@ -21,23 +21,23 @@ Complete!
 Complete!
 
 ## Basic Algorithm Scripting
-In Progress...
-* Reverse a String Complete   *
-* Factorialize a Number Complete   *
-* Check for Palindromes Complete   *
-* Find the Longest Word in a String Complete   *
-* Title Case a Sentence Complete   *
-* Return Largest Numbers in Arrays Complete   *
-* Confirm the Ending Complete   *
-* Repeat a string repeat a string Complete   *
-* Truncate a string Complete   *
-* Chunky Monkey Complete   *
-* Slasher Flick Complete   *
-* Mutations Complete   *
-* Falsy Bouncer Complete   *
-* Seek and Destroy Complete   *
-* Where do I belong Complete   *
-* Caesars Cipher Incomplete   *
+Complete! Solutions available under freecodecamp \<code>
+* Reverse a String
+* Factorialize a Number
+* Check for Palindromes
+* Find the Longest Word in a String
+* Title Case a Sentence
+* Return Largest Numbers in Arrays
+* Confirm the Ending
+* Repeat a string repeat a string
+* Truncate a string
+* Chunky Monkey
+* Slasher Flick
+* Mutations
+* Falsy Bouncer
+* Seek and Destroy
+* Where do I belong
+* Caesars Cipher
 
 ## JSON APIs and Ajax
 Incomplete.
