@@ -40,7 +40,7 @@ Complete! Solutions available under freecodecamp \<code>
 * Caesars Cipher
 
 ## JSON APIs and Ajax
-Incomplete.
+Complete!
 
 ## Intermediate Front End Development Projects
 Incomplete.
