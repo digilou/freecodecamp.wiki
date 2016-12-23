@@ -44,6 +44,10 @@ Complete!
 
 ## Intermediate Front End Development Projects
 Incomplete.
+* Random Quote Machine
+* Local Weather
+* Wikipedia Viewer
+* Twitch.tv JSON API
 
 ## Intermediate Algorithm Scripting
 Incomplete.
