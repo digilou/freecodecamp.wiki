@@ -44,7 +44,7 @@ Complete!
 
 ## Intermediate Front End Development Projects
 Incomplete.
-* Random Quote Machine
+* [Random Quote Machine](http://codepen.io/digilou/full/jVoEdd/) Complete!
 * Local Weather
 * Wikipedia Viewer
 * Twitch.tv JSON API
